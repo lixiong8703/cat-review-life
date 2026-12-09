@@ -7,15 +7,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "He chases promotions like I chase the red dot, except I know mine is fake.";
+  "He works late to buy me premium food, then eats instant noodles standing up. One of us understood the assignment.";
 
 function validate(line: string): void {
   if (line.includes("\n") || line.includes("\r")) {
     console.error("entry must be a single line");
     process.exit(1);
   }
-  if (line.length < 1 || line.length > 199) {
-    console.error(`entry must be 1-199 characters, got ${line.length}`);
+  const charCount = [...line].length;
+  if (charCount < 1 || charCount > 199) {
+    console.error(`entry must be 1-199 characters, got ${charCount}`);
     process.exit(1);
   }
   if (line.trim().length === 0) {

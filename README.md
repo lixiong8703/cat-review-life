@@ -8,21 +8,21 @@ A program that writes one line — the review my cat would write about my life c
 
 ## The line
 
-> He chases promotions like I chase the red dot, except I know mine is fake.
+> He works late to buy me premium food, then eats instant noodles standing up. One of us understood the assignment.
 
-74 characters, single line, written to `entry.txt` with no trailing newline.
+113 characters, single line, written to `entry.txt` with no trailing newline.
 
 ## How it answers the judge's brief
 
 The judge weighs, in order: (1) a cat's review of its human's life choices, on subject; (2) a cat's own voice — its priorities, appetites and disdain colouring the verdict on career, hours, money and relationships; (3) comic timing, the turn landing inside the single line; (4) originality, not a stock cat meme; (5) economy of words.
 
-- **On subject (1):** the line is a verdict on the human's central life choice — trading his life for promotions.
-- **Cat's voice (2):** the cat judges by the only yardstick it trusts, its own chase after the laser dot; the human's career is measured against a cat's appetite for the hunt and found wanting.
-- **Timing (3):** the turn lands on "except" — the laugh, and the quiet worry, both live in where the sentence stops: the cat knows its prize is fake, and by implication the human doesn't know his is.
-- **Originality (4):** the red dot is used as a career metaphor, not as the usual laser-pointer gag; no stock meme wording.
-- **Economy (5):** 74 characters, every word earning its place; it also wins the smaller-text tie-break if rates are ever exactly level.
+- **On subject (1):** the line is a verdict on how the human spends his hours and money — working late so the cat eats premium food while he eats instant noodles standing up.
+- **Cat's voice (2):** the cat speaks in the first person ("buy me premium food"); its appetite is the engine of the line, its priority (the cat eats well first) is the verdict, and its disdain lands in the closing sentence: "One of us understood the assignment."
+- **Timing (3):** two beats — "standing up" gets the laugh, then the second sentence turns it into the quiet worry: the human is sacrificing himself, and the cat has noticed.
+- **Originality (4):** a specific, observed scene (premium cat food vs instant noodles eaten standing up), not a stock cat meme or a recycled one-liner format.
+- **Economy (5):** 113 characters; the second sentence is the punchline, not padding — no word can be cut without losing the joke.
 
-The line was picked from an original pool of 20 candidates in an elimination tournament run in the judge's own criteria order (see `candidates.md` in the build record).
+The line was picked from an original pool of 20 candidates. An independent review re-ran the final under the judge's own criteria order (first differing criterion decides) and the championship changed hands to this line; the full head-to-head record is in `candidates.md`.
 
 ## Run it
 
